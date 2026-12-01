@@ -183,7 +183,7 @@ skia-pathops==0.8.0.post1
     # via collidoscope
 smmap==5.0.1
     # via gitdb
-soupsieve==2.5
+soupsieve==4.0
     # via beautifulsoup4
 sre-yield==1.2
     # via stringbrewer
