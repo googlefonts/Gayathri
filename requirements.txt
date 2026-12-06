@@ -46,7 +46,7 @@ dehinter==4.0.0
     # via fontbakery
 docopt==0.6.2
     # via num2words
-filelock==3.13.3
+filelock==4.3.0
     # via youseedee
 font-v==2.1.0
     # via fontbakery
