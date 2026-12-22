@@ -164,7 +164,7 @@ pyyaml==6.0.1
     #   fontbakery
     #   glyphsets
     #   shaperglot
-requests==2.31.0
+requests==2.33.0
     # via
     #   fontbakery
     #   glyphsets
