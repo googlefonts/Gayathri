@@ -97,7 +97,7 @@ gfsubsets==2024.2.5
     # via fontbakery
 gitdb==4.0.11
     # via gitpython
-gitpython==3.1.43
+gitpython==3.2.1
     # via font-v
 glyphsets==0.6.17
     # via fontbakery
