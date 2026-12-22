@@ -60,7 +60,7 @@ fontmath==0.9.3
     # via
     #   fontmake
     #   ufo2ft
-fonttools[lxml,ufo,unicode]==4.51.0
+fonttools[lxml,ufo,unicode]==4.60.2
     # via
     #   axisregistry
     #   babelfont
@@ -85,9 +85,7 @@ fonttools[lxml,ufo,unicode]==4.51.0
 freetype-py==2.3.0
     # via fontbakery
 fs==2.4.16
-    # via
-    #   fontfeatures
-    #   fonttools
+    # via fontfeatures
 gflanguages==0.5.17
     # via
     #   fontbakery
@@ -218,7 +216,7 @@ uharfbuzz==0.39.1
     #   collidoscope
     #   fontbakery
     #   vharfbuzz
-unicodedata2==15.1.0
+unicodedata2==18.0.0
     # via
     #   fonttools
     #   glyphsets
