@@ -106,7 +106,7 @@ glyphslib==6.7.0
     #   babelfont
     #   fontmake
     #   glyphsets
-idna==3.6
+idna==3.15
     # via requests
 importlib-resources==6.4.0
     # via gfsubsets
